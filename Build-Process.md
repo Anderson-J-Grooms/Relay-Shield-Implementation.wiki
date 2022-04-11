@@ -22,4 +22,4 @@ Step 7: Attach the output wires of the control pad to the control pins correspon
 
 ![image5(1)](https://user-images.githubusercontent.com/99063461/162650054-26c4c359-cc46-4a11-9fcf-24cee316cc58.jpeg)
 
-And that's it! Each relay is tied a specific pin on the shield. This means that by using the button system to pass the Arduino's 5V to the corresponding pin, we can control each motor without any programming. To ensure that your project is working properly, you can see a demo of my project here: https://youtube.com/shorts/wyTqpUuQKzU?feature=share
+And that's it! Each relay is tied to a specific pin on the shield. This means that by using the button system to pass the Arduino's 5V to the corresponding pin, we can control each motor without any programming. To ensure that your project is working properly, you can see a demo of my project here: https://youtube.com/shorts/wyTqpUuQKzU?feature=share
