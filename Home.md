@@ -1,6 +1,6 @@
 # Welcome to the Relay-Shield-Implementation wiki!
 
-<img src="  ../Relay-Shield-Implementation/robot.png  ">
+* <figure><figcaption>Jump Button</figcaption><img src="https://github.com/Anderson-J-Grooms/Relay-Shield-Implementation/robot.png" width="1000" /></figure>
 
 
 
