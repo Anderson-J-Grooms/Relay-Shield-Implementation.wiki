@@ -1,4 +1,8 @@
+Step 1: Cut the connector from the end of the battery pack and strip back the wires for soldering
+
 ![image0(9)](https://user-images.githubusercontent.com/99063461/162650055-c47e698b-bad8-46d8-b9a9-08c4c993a221.jpeg)
+
+Step 2:
 ![image1(4)](https://user-images.githubusercontent.com/99063461/162650057-4416ec8a-5644-4a01-96cd-914389ddbef4.jpeg)
 ![image2(3)](https://user-images.githubusercontent.com/99063461/162650049-a477c9d8-4471-4e8b-b469-f65dae45505d.jpeg)
 ![image3(2)](https://user-images.githubusercontent.com/99063461/162650051-720b05cc-3388-4c4f-8610-d618209c0685.jpeg)
